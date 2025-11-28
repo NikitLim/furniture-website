@@ -52,7 +52,7 @@
     background-color: rgb(72, 68, 100);
     height: 70px;
     width: 200px;
-
+    border: 0;
 }
 
 .section1__content__button:hover{
@@ -140,4 +140,124 @@
 .section3__button:hover{
     background-color: rgb(42, 37, 75);
     color: rgb(249, 249, 249);
+}
+
+.section4{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 100px;
+}
+
+.section4__title{
+    font-weight: normal;
+    font-size: 35px;
+}
+
+.section4__text{
+    text-align: center;
+    font-size: 15px;
+}
+
+.section4__email{
+    display: flex;
+    margin-top: 40px;
+}
+
+.section4__email--form{
+    height: 40px;
+    width: 300px;
+    background-color: #f9f9f9;
+    border: 0;
+}
+
+.section4__email--button{
+    background-color: rgb(41, 36, 74);
+    color: white;
+    height: 40px;
+    width: 100px;
+    border: 0;
+}
+
+.section4__email--button:hover{
+    background-color: white;
+    color: rgb(41, 36, 74);
+}
+
+::placeholder {
+  font-size: 14px;
+  padding-left: 15px;
+}
+
+.section5{
+    margin-right: 10px;
+    margin-left: 60px;
+    display: flex;
+    margin-top: 100px;
+    justify-content: space-between;
+}
+
+.section5--content{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 600px;
+    margin-top: 60px;
+}
+
+.section5__title{
+    font-weight: normal;
+    font-size: 30px;
+}
+
+.section5__text{
+    font-size: 20px;
+}
+
+.section5__button{
+    display: block;
+    margin-top: 210px;
+    font-size: 15px;
+    color: rgb(42, 37, 75);
+    background-color: rgb(249, 249, 249);
+    height: 50px;
+    width: 150px;
+    border: 0;
+}
+
+.section5__button:hover{
+    background-color: rgb(42, 37, 75);
+    color: rgb(249, 249, 249);
+}
+
+.footer{
+    background-color: rgb(42,37,75);
+    height: 100%;
+}
+
+.footer__menu{
+    display: flex;
+    margin-left: 60px;
+    gap: 155px;
+    padding-top: 50px;
+}
+
+.footer__menu__nav{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: white;
+    font-size: 10px;
+}
+
+.footer__menu__nav__title{
+    font-size: 17px;
+    font-weight: normal;
+    color: white;
+}
+
+.footer__menu__nav__text{
+    font-weight: normal;
 }
