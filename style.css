@@ -3,7 +3,22 @@
     padding: 0;
     box-sizing: border-box;
 }
-.header{
+
+@font-face {
+  font-family: 'MyFont';
+  src: url('/Fonts/OTF/ClashDisplay-Regular.otf') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  font-family: 'MyFont', sans-serif;
+  scroll-behavior: smooth;
+}
+
+
+.header__container{
     display: flex;
     justify-content: space-between;
     margin-top: 20px;
@@ -11,7 +26,17 @@
     margin-right: 30px;
 }
 
-.header__hr{
+.header__search{
+    height: 20px;
+    width: 20px;
+}
+
+.header__logo{
+    height: 20px;
+}
+
+
+.header__line{
     margin: auto;
     margin-top: 30px;
     width: 97%;
@@ -22,6 +47,17 @@
     display: flex;
     justify-content: center;
     gap: 30px;
+}
+
+.nav__item{
+    text-decoration: none;
+    outline: none;
+    color: inherit;
+}
+
+.nav__item:hover{
+    color: rgb(130, 168, 171);
+    outline: none;
 }
 
 .section1{
@@ -37,14 +73,14 @@
     width: 100%;
 }
 
-.section1__content__title{
+.section1__title{
     color: white;
     font-size: 40px;
     margin-top: 80px;
     margin-left: 40px;
 }
 
-.section1__content__button{
+.section1__button{
     font-size: 20px;
     margin-left: 40px;
     margin-top: 40px;
@@ -55,12 +91,12 @@
     border: 0;
 }
 
-.section1__content__button:hover{
+.section1__button:hover{
     background-color: white;
     color: rgb(72, 68, 100);
 }
 
-.section1__content__text{
+.section1__text{
     background: rgb(25, 27, 63);
     font-size: 20px;
     margin-left: 40px;
@@ -70,6 +106,10 @@
 }
 
 .section2{
+    margin-top: 100px;
+}
+
+.section2__grid{
     display: flex;
     margin-top: 30px;
     margin-left: 60px;
@@ -77,14 +117,13 @@
     gap: 80px;
 }
 
-.section2_main__title{
-    margin-top: 100px;
+.section2__title{
     display: flex;
     justify-content: center;
     font-weight: normal;
 }
 
-.section2__card__title{
+.section2__card-title{
     font-weight: normal;
 }
 
@@ -94,7 +133,7 @@
     gap: 10px;
 }
 
-.section2__card__img{
+.section2__icon{
     height: 20px;
     width: 20px;
 }
@@ -106,7 +145,7 @@
     font-size: 30px;
 }
 
-.section3{
+.section3__grid{
     display: flex;
     margin-top: 10px;
     margin-left: 60px;
@@ -120,7 +159,7 @@
     gap: 7px;
 }
 
-.section3__card__title{
+.section3__card-title{
     font-weight: normal;
 }
 
@@ -161,19 +200,19 @@
     font-size: 15px;
 }
 
-.section4__email{
+.section4__form{
     display: flex;
     margin-top: 40px;
 }
 
-.section4__email--form{
+.section4__input{
     height: 40px;
     width: 300px;
     background-color: #f9f9f9;
     border: 0;
 }
 
-.section4__email--button{
+.section4__button{
     background-color: rgb(41, 36, 74);
     color: white;
     height: 40px;
@@ -181,7 +220,7 @@
     border: 0;
 }
 
-.section4__email--button:hover{
+.section4__button:hover{
     background-color: white;
     color: rgb(41, 36, 74);
 }
@@ -199,7 +238,7 @@
     justify-content: space-between;
 }
 
-.section5--content{
+.section5__content{
     display: flex;
     flex-direction: column;
     gap: 20px;
@@ -235,16 +274,17 @@
 .footer{
     background-color: rgb(42,37,75);
     height: 100%;
+    position: relative;
 }
 
-.footer__menu{
+.footer__content{
     display: flex;
     margin-left: 60px;
     gap: 155px;
     padding-top: 50px;
 }
 
-.footer__menu__nav{
+.footer__column{
     display: flex;
     flex-direction: column;
     gap: 10px;
@@ -252,12 +292,60 @@
     font-size: 10px;
 }
 
-.footer__menu__nav__title{
+.footer__title{
     font-size: 17px;
     font-weight: normal;
     color: white;
 }
 
-.footer__menu__nav__text{
+.footer__link{
     font-weight: normal;
+}
+
+.footer__input{
+    height: 45px;
+    width: 400px;
+    background-color: #494465;
+    border: 0;
+}
+
+.footer__input::placeholder  {
+  font-size: 14px;
+  padding-left: 15px;
+  color: white;
+}
+
+.footer__form{
+    display: flex;
+}
+
+.footer__button{
+    width: 100px;
+    border: 0;
+}
+
+.footer__button:hover {
+    background-color: #494465;
+    color: white;
+}
+
+.footer__line{
+    margin: auto;
+    margin-top: 30px;
+    width: 97%;
+}
+
+.footer__bottom{
+    display: flex;
+    margin-top: 15px;
+}
+
+.footer__copyright{
+    color: white;
+    margin-left: 60px;
+}
+
+/* Модификатор для второй секции section3 */
+.section3--popular {
+    margin-top: 100px;
 }

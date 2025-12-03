@@ -7,150 +7,152 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <div class="header">
-            <img src="icons/Search.png" alt="">
-            <img src="Лого.png" alt="">
-            <div>
-                <img src="icons/Shopping--cart.png" alt="">
-                <img src="icons/User--avatar.png" alt="">
+    <header class="header">
+        <div class="header__container">
+            <img src="icons/Search.png" alt="" class="header__search">
+            <img src="Лого.png" alt="" class="header__logo">
+            <div class="header__actions">
+                <img src="icons/Shopping--cart.png" alt="" class="header__search">
+                <img src="icons/User--avatar.png" alt="" class="header__search">
             </div>
         </div>
 
-        <hr class="header__hr">
+        <hr class="header__line">
 
         <nav class="nav">
-            <p>Plant pots</p>
-            <p>Ceramics</p>
-            <p>Tables</p>
-            <p>Chairs</p>
-            <p>Crockery</p>
-            <p>Tableware</p>
-            <p>Cutlery</p>
+            <a href ="#section1" class="nav__item">Plant pots</a>
+            <a href="#section2" class="nav__item">Ceramics</a>
+            <a href="#section3" class="nav__item">Tables</a>
+            <a href="#section4" class="nav__item">Chairs</a>
+            <a href="#section5" class="nav__item">Crockery</a>
+            <a href="#footer" class="nav__item">Tableware</a>
         </nav>
     </header>
 
-    <main>
-        <section class="section1">
+    <main class="main">
+        <section class="section1" id="section1">
             <div class="section1__content">
-                <h2 class="section1__content__title"> 
+                <h2 class="section1__title"> 
                     The furniture brand for the
                     <br> 
                     future, with timeless designs
                 </h2>
-                <button class="section1__content__button">
+                <button class="section1__button">
                     View collection
                 </button>
-                <p class="section1__content__text"> 
+                <p class="section1__text"> 
                     A new era in eco friendly furniture with Avelon, the French luxury retail brand
                     with nice fonts, tasteful colors and a beautiful way to display things digitally 
                     using modern web technologies.
                 </p>
             </div>
-            <div>
-                <img src="photo/Right Image.png" alt="">
+            <div class="section1__image">
+                <img src="photo/Right Image.png" alt="" class="section1__img">
             </div>
-            
         </section>
-        <section>
-            <h2 class="section2_main__title">What makes our brand different</h2>
-            <div class="section2">
+        
+        <section class="section2" id="section2">
+            <h2 class="section2__title">What makes our brand different</h2>
+            <div class="section2__grid">
                 <div class="section2__card">
-                    <img src="icons/Delivery.png" class="section2__card__img" alt="">
-                    <h3 class="section2__card__title">Next day as standard</h3>
-                    <p class="section2__card__text">
+                    <img src="icons/Delivery.png" class="section2__icon" alt="">
+                    <h3 class="section2__card-title">Next day as standard</h3>
+                    <p class="section2__card-text">
                         Order before 3pm and get your order
                         the next day as standard
                     </p>
                 </div>
                 <div class="section2__card">
-                    <img src="icons/Checkmark--outline.png" class="section2__card__img" alt="">
-                    <h3 class="section2__card__title"> Made by true artisans</h3>
-                    <p class="section2__card__text"> Handmade crafted goods made with
- real passion and craftmanship</p>
+                    <img src="icons/Checkmark--outline.png" class="section2__icon" alt="">
+                    <h3 class="section2__card-title">Made by true artisans</h3>
+                    <p class="section2__card-text">Handmade crafted goods made with
+                        real passion and craftmanship</p>
                 </div>
                 <div class="section2__card">
-                    <img src="icons/Purchase.png" class="section2__card__img" alt="">
-                    <h3 class="section2__card__title"> Unbeatable prices</h3>
-                    <p class="section2__card__text"> For our materials and quality you 
-won’t find better prices anywhere</p>
+                    <img src="icons/Purchase.png" class="section2__icon" alt="">
+                    <h3 class="section2__card-title">Unbeatable prices</h3>
+                    <p class="section2__card-text">For our materials and quality you 
+                        won't find better prices anywhere</p>
                 </div>
                 <div class="section2__card">
-                    <img src="icons/Sprout.png" class="section2__card__img" alt="">
-                    <h3 class="section2__card__title">Recycled packaging</h3>
-                    <p class="section2__card__text">We use 100% recycled packaging to 
-ensure our footprint is manageable</p>
+                    <img src="icons/Sprout.png" class="section2__icon" alt="">
+                    <h3 class="section2__card-title">Recycled packaging</h3>
+                    <p class="section2__card-text">We use 100% recycled packaging to 
+                        ensure our footprint is manageable</p>
                 </div>
             </div>
         </section>
-        <section>
-            <h2 class="section3__title"> New ceramics</h2>
-            <div class="section3">
+        
+        <section class="section3" id="section3">
+            <h2 class="section3__title">New ceramics</h2>
+            <div class="section3__grid">
                 <div class="section3__card">
-                    <img src="photo/chair black.png" alt="">
-                    <h3 class="section3__card__title"> The Dandy chair</h3>
-                    <p>£250</p>
+                    <img src="photo/chair black.png" alt="" class="section3__image">
+                    <h3 class="section3__card-title">The Dandy chair</h3>
+                    <p class="section3__price">£250</p>
                 </div>
                 <div class="section3__card">
-                    <img src="photo/chair black background.png" alt="">
-                    <h3 class="section3__card__title">Rustic Vase Set</h3>
-                    <p>£155</p>
+                    <img src="photo/chair black background.png" alt="" class="section3__image">
+                    <h3 class="section3__card-title">Rustic Vase Set</h3>
+                    <p class="section3__price">£155</p>
                 </div>
                 <div class="section3__card">
-                    <img src="photo/vase.png" alt="">
-                    <h3 class="section3__card__title">The Silky Vase</h3>
-                    <p>£125</p>
+                    <img src="photo/vase.png" alt="" class="section3__image">
+                    <h3 class="section3__card-title">The Silky Vase</h3>
+                    <p class="section3__price">£125</p>
                 </div>
                 <div class="section3__card">
-                    <img src="photo/lamp.png" alt="">
-                    <h3 class="section3__card__title">The Lucy Lamp</h3>
-                    <p>£399</p>
+                    <img src="photo/lamp.png" alt="" class="section3__image">
+                    <h3 class="section3__card-title">The Lucy Lamp</h3>
+                    <p class="section3__price">£399</p>
                 </div>
             </div>
             <button class="section3__button">
-                    View collection
+                View collection
             </button>
         </section>
-        <section>
-            <h2 class="section3__title"> Our popular products</h2>
-            <div class="section3">
-                <div class="section3__card">
-                    <img src="photo/Large.png" alt="">
-                    <h3 class="section3__card__title"> The Poplar suede sofa</h3>
-                    <p>£980</p>
+        
+        <section class="section3 section3--popular">
+            <h2 class="section3__title">Our popular products</h2>
+            <div class="section3__grid">
+                <div class="section3__card section3__card--large">
+                    <img src="photo/Large.png" alt="" class="section3__image">
+                    <h3 class="section3__card-title">The Poplar suede sofa</h3>
+                    <p class="section3__price">£980</p>
                 </div>
                 <div class="section3__card">
-                    <img src="photo/chair black.png" alt="">
-                    <h3 class="section3__card__title">The Dandy chair</h3>
-                    <p>£250</p>
+                    <img src="photo/chair black.png" alt="" class="section3__image">
+                    <h3 class="section3__card-title">The Dandy chair</h3>
+                    <p class="section3__price">£250</p>
                 </div>
                 <div class="section3__card">
-                    <img src="photo/chair black background.png" alt="">
-                    <h3 class="section3__card__title">The Dandy chair</h3>
-                    <p>£250</p>
+                    <img src="photo/chair black background.png" alt="" class="section3__image">
+                    <h3 class="section3__card-title">The Dandy chair</h3>
+                    <p class="section3__price">£250</p>
                 </div>
             </div>
             <button class="section3__button">
-                    View collection
+                View collection
             </button>
         </section>
-        <section class="section4">
+        
+        <section class="section4" id="section4">
             <h2 class="section4__title">Join the club and get the benefits</h2>
             <p class="section4__text"> 
                 Sign up for our newsletter and receive exclusive offers on new 
                 <br>
                 ranges, sales, pop up stores and more
             </p>
-            <div class="section4__email">
-                <form action="" >
-                    <input type="text" id="email" placeholder="your@email.com" class="section4__email--form">
+            <div class="section4__form">
+                <form action="" class="section4__form-container">
+                    <input type="text" id="email" placeholder="your@email.com" class="section4__input">
                 </form>
-                <button class="section4__email--button">Sign up</button>
+                <button class="section4__button">Sign up</button>
             </div>
         </section>
 
-        <section class="section5">
-            <div class="section5--content">
+        <section class="section5" id="section5">
+            <div class="section5__content">
                 <h2 class="section5__title">
                     From a studio in London to a global brand with
                     over 400 outlets
@@ -164,50 +166,53 @@ ensure our footprint is manageable</p>
                     breathe and design so our Chelsea boutique become the hotbed for the 
                     London interior design community.
                 </p>
-                <button class="section5__button"> Get in touch</button>
+                <button class="section5__button">Get in touch</button>
             </div>
-            <img src="photo/Image.png" alt="">
+            <img src="photo/Image.png" alt="" class="section5__image">
         </section>
     </main>
 
-    <footer class="footer">
-        <div class="footer__menu">
-            <div class="footer__menu__nav">
-                <h2 class="footer__menu__nav__title">Menu</h2>
-                <h2 class="footer__menu__nav__text">New arrivals</h2>
-                <h2 class="footer__menu__nav__text">Best sellers</h2>
-                <h2 class="footer__menu__nav__text">Recently viewed</h2>
-                <h2 class="footer__menu__nav__text">Popular this week</h2>
-                <h2 class="footer__menu__nav__text">All products</h2>
+    <footer class="footer" id="footer">
+        <div class="footer__content">
+            <div class="footer__column">
+                <h2 class="footer__title">Menu</h2>
+                <h2 class="footer__link">New arrivals</h2>
+                <h2 class="footer__link">Best sellers</h2>
+                <h2 class="footer__link">Recently viewed</h2>
+                <h2 class="footer__link">Popular this week</h2>
+                <h2 class="footer__link">All products</h2>
             </div>
-            <div class="footer__menu__nav">
-                <h2 class="footer__menu__nav__title">Categories</h2>
-                <h2 class="footer__menu__nav__text">Crockery</h2>
-                <h2 class="footer__menu__nav__text">Furniture</h2>
-                <h2 class="footer__menu__nav__text">Homeware</h2>
-                <h2 class="footer__menu__nav__text">Plant pots</h2>
-                <h2 class="footer__menu__nav__text">Chairs</h2>
-                <h2 class="footer__menu__nav__text">Crockery</h2>
+            <div class="footer__column">
+                <h2 class="footer__title">Categories</h2>
+                <h2 class="footer__link">Crockery</h2>
+                <h2 class="footer__link">Furniture</h2>
+                <h2 class="footer__link">Homeware</h2>
+                <h2 class="footer__link">Plant pots</h2>
+                <h2 class="footer__link">Chairs</h2>
+                <h2 class="footer__link">Crockery</h2>
             </div>
-            <div class="footer__menu__nav">
-                <h2 class="footer__menu__nav__title">Our company</h2>
-                <h2 class="footer__menu__nav__text">About us</h2>
-                <h2 class="footer__menu__nav__text">Vacancies</h2>
-                <h2 class="footer__menu__nav__text">Contact us</h2>
-                <h2 class="footer__menu__nav__text">Privacy</h2>
-                <h2 class="footer__menu__nav__text">Returns policy</h2>
+            <div class="footer__column">
+                <h2 class="footer__title">Our company</h2>
+                <h2 class="footer__link">About us</h2>
+                <h2 class="footer__link">Vacancies</h2>
+                <h2 class="footer__link">Contact us</h2>
+                <h2 class="footer__link">Privacy</h2>
+                <h2 class="footer__link">Returns policy</h2>
             </div>
-            <div class="footer__form">
-                <h2 class="footer__menu__nav__title">Join our mailing list</h2>
-                <form action="">
-                    <input type="text" placeholder="your@email.com">
-                </form>
+            <div class="footer__subscribe">
+                <h2 class="footer__title">Join our mailing list</h2>
+                <div class="footer__form">
+                    <form action="" class="footer__form-container">
+                        <input type="text" placeholder="your@email.com" class="footer__input">
+                    </form>
+                    <button class="footer__button">Sign up</button>
+                </div>
             </div>
         </div>
-        <hr>
-        <div></div>
+        <hr class="footer__line">
+        <div class="footer__bottom">
+            <p class="footer__copyright">Copyright 2022 Avion LTD</p>
+        </div>
     </footer>
-
-
 </body>
 </html>
