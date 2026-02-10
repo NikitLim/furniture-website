@@ -47,6 +47,7 @@
     display: flex;
     justify-content: center;
     gap: 30px;
+    flex-wrap: wrap;
 }
 
 .nav__item{
@@ -62,15 +63,18 @@
 
 .section1{
     margin-top: 30px;
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr 1fr ;
     padding-left: 60px;
     padding-right: 60px;
+    
 }
 
 .section1__content{
     background-color: rgb(42,37,75);
-    height: 584px;
+    height: 100%;
     width: 100%;
+    height: 1fr;
 }
 
 .section1__title{
@@ -91,6 +95,14 @@
     border: 0;
 }
 
+@media(max-width:1100px){
+    .section1{
+        display: grid;
+        grid-template-columns: 1fr;
+
+    }
+}
+
 .section1__button:hover{
     background-color: white;
     color: rgb(72, 68, 100);
@@ -105,6 +117,11 @@
     width: 75%;
 }
 
+.section1__image{
+    width: 100%;
+    height: 1fr;
+}
+
 .section2{
     margin-top: 100px;
 }
@@ -115,6 +132,8 @@
     margin-left: 60px;
     margin-right: 60px;
     gap: 80px;
+    flex-wrap: wrap;
+    justify-content: space-around;
 }
 
 .section2__title{
@@ -131,6 +150,7 @@
     display: flex;
     flex-direction: column;
     gap: 10px;
+    width: 250px;
 }
 
 .section2__icon{
@@ -151,6 +171,7 @@
     margin-left: 60px;
     margin-right: 60px;
     justify-content: space-between;
+    flex-wrap: wrap;
 }
 
 .section3__card{
@@ -179,6 +200,10 @@
 .section3__button:hover{
     background-color: rgb(42, 37, 75);
     color: rgb(249, 249, 249);
+}
+
+.section3__image-divan{
+    width: 100%;
 }
 
 .section4{
@@ -232,12 +257,18 @@
 
 .section5{
     margin-right: 10px;
-    margin-left: 60px;
-    display: flex;
+    padding-left: 60px;
+    display: grid;
     margin-top: 100px;
     justify-content: space-between;
+    grid-template-columns: 1fr 1fr;
 }
 
+@media(max-width:1100px){
+    .section5{
+        grid-template-columns: 1fr;
+    }
+}
 .section5__content{
     display: flex;
     flex-direction: column;
@@ -253,6 +284,10 @@
 
 .section5__text{
     font-size: 20px;
+}
+
+.section5__image{
+    width: 100%;
 }
 
 .section5__button{
@@ -282,6 +317,7 @@
     margin-left: 60px;
     gap: 155px;
     padding-top: 50px;
+    flex-wrap: wrap;
 }
 
 .footer__column{
@@ -348,4 +384,27 @@
 /* Модификатор для второй секции section3 */
 .section3--popular {
     margin-top: 100px;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 60px;
+}
+
+
+.section1,
+.section2__grid,
+.section3__grid,
+.section5{
+    margin-left:60px;
+    margin-right:60px;
+    padding-left:0;
+    padding-right:0;
+}
+
+img{
+  max-width: 100%;
+  height: auto;
+  display: block;
 }
